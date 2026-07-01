@@ -1,0 +1,6 @@
+com\iiot\simulator\MainApplication.class
+com\iiot\simulator\CloudServer.class
+com\iiot\simulator\EdgeAnalyzer.class
+com\iiot\simulator\CloudServer$DiagnosisService.class
+com\iiot\simulator\SensorData.class
+com\iiot\simulator\DataGenerator.class
